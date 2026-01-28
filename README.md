@@ -1,9 +1,9 @@
 
-# Verification Bot – Dokumentacja Techniczna
+# Gatekeeper – Dokumentacja Techniczna
 
 ![Bot Logo](link_do_logo_tutaj)
 
-Verification Bot to **publiczny bot Discord** służący do automatycznej weryfikacji użytkowników.
+Gatekeeper to **publiczny bot Discord** służący do automatycznej weryfikacji użytkowników.
 Chroni serwer przed spamem i botami, stosując **CAPTCHA w prywatnych wiadomościach (DM)**, automatyczne role i akcje po nieudanych próbach.
 
 ---
@@ -16,8 +16,7 @@ Chroni serwer przed spamem i botami, stosując **CAPTCHA w prywatnych wiadomośc
 4. [Embedy i formatowanie](#embedy-i-formatowanie)
 5. [Taski i automatyzacja](#taski-i-automatyzacja)
 6. [Kody błędów](#kody-bledow)
-7. [Dobre praktyki](#dobre-praktyki)
-8. [Linki](#linki)
+7. [Linki](#linki)
 
 ---
 
@@ -174,23 +173,10 @@ Akcja podjęta: KICK / MUTE
 | `ERR_CHANNEL_NOT_FOUND` | Kanał weryfikacji nie istnieje lub brak dostępu            |
 | `ERR_GENERAL`           | Błąd ogólny (np. brak uprawnień, nieoczekiwany wyjątek)    |
 
-> Wszystkie kody błędów są **logowane w konsoli**, aby właściciel serwera mógł łatwo debugować.
-
----
-
-## Dobre praktyki
-
-* **Nie zmieniać konfiguracji setup bez usunięcia bota**
-* **Sprawdzić uprawnienia bota** do ról i kick/mute
-* **Regularnie monitorować kanał weryfikacji** i historię wiadomości
-* **Nie udostępniać tokena bota publicznie**
-
 ---
 
 ## Linki
 
 * **Dodaj bota:** [Kliknij tutaj](INVITE_BOT)
 * **Support Server:** [Kliknij tutaj](SUPPORT_SERVER)
-* **Dokumentacja:** [Kliknij tutaj](DOCS_URL)
 
----
